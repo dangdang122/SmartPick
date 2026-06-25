@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:id="@+id/tv_option_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#111111"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"/>
+
+    <ImageView
+        android:id="@+id/iv_option_phone"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginBottom="32dp"
+        android:scaleType="centerInside"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Storage Option"
+        android:textSize="15sp"
+        android:textColor="#666666"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <RadioGroup
+        android:id="@+id/rg_storage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rb_storage_256gb"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="256GB"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:checked="true"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioButton
+            android:id="@+id/rb_storage_512gb"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="512GB"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioButton
+            android:id="@+id/rb_storage_1tb"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="1TB"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:visibility="gone"/>
+    </RadioGroup>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/btn_back_to_main"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginBottom="8dp"
+        android:text="Back"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#757575"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btn_to_result"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="Compare Price"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#1E88E5"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
